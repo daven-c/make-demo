@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Optional styled composer for make-demo: restyles a clean recording (raw.mp4 + timeline.json) with Remotion.",
   "dependencies": {
-    "@remotion/cli": "4.0.542",
+    "@remotion/cli": "4.0.549",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "remotion": "4.0.542"
